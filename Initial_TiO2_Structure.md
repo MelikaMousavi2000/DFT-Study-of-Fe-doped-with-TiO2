@@ -240,6 +240,22 @@ The optimized structure is therefore suitable for lattice parameter analysis and
 
 The total energy decreased from approximately −4956.675 eV at step 1 to −4956.699 eV at step 7, a reduction of about 0.024 eV.
 
+### 3.4. Optimized Structure
+<img width="1891" height="1026" alt="Screenshot (2104)" src="https://github.com/user-attachments/assets/b1a7978c-17c9-4dc2-a343-278a8b720689" />
+
+Geometry optimization completed successfully. CASTEP used the 6-atom primitive cell (2 Ti + 4 O); the values below are converted to the 12-atom conventional cell.
+
+| Parameter | Initial | Optimized | Change |
+|:---|:---:|:---:|:---:|
+| a = b (Å) | 3.785 | 3.799 | +0.4% |
+| c (Å) | 9.514 | 9.713 | +2.1% |
+| Volume (Å³) | 136.30 | 140.16 | +2.8% |
+
+- Ti–O bond lengths: 1.946 Å (equatorial, ×4) and 2.003 Å (apical, ×2)
+- Plane-wave cut-off: 571.4 eV; k-point grid: 4 × 4 × 5
+
+The slight overestimation of c is typical of the GGA-PBE functional.
+
 <img width="1917" height="1030" alt="Screenshot (2103)" src="https://github.com/user-attachments/assets/b976d30c-1dbb-4a0f-bafb-7fffb007df03" />
 
 Most of the reduction occurred in the first optimization step. The energy remained nearly constant from step 5 onward, which is consistent with the convergence plot and indicates that a stable (minimum-energy) structure was reached.
