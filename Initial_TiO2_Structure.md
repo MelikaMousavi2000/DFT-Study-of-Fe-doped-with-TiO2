@@ -212,4 +212,35 @@ We selected 4 out of 8 available CPU cores to balance calculation speed and comp
 
 <img width="1920" height="1080" alt="Screenshot (2082)" src="https://github.com/user-attachments/assets/346be502-8207-472f-b3c6-a65de1555d52" />
 
+### 3.2. Geometry Optimization Convergence
+
+<img width="1900" height="1028" alt="Screenshot (2099)" src="https://github.com/user-attachments/assets/13bb9dd5-3ed5-4793-984c-f60484623160" />
+
+The CASTEP geometry optimization of pristine anatase TiO₂ converged at step 7, with all four criteria below their tolerances.
+
+| Criterion | Final value (approx.) | Tolerance | Status |
+|:---|:---:|:---:|:---:|
+| Energy change (eV/atom) | 4.5 × 10⁻⁶ | 1 × 10⁻⁵ | ✅ |
+| Max. force (eV/Å) | 0.0013 | 0.03 | ✅ |
+| Max. stress (GPa) | 0.021 | 0.05 | ✅ |
+| Max. displacement (Å) | 2.9 × 10⁻⁴ | 1 × 10⁻³ | ✅ |
+
+The optimized structure is therefore suitable for lattice parameter analysis and subsequent DFT calculations.
+
+## References
+
+1. P. Hohenberg and W. Kohn, *Phys. Rev.* **136**, B864 (1964).
+2. W. Kohn and L. J. Sham, *Phys. Rev.* **140**, A1133 (1965).
+3. J. P. Perdew, K. Burke and M. Ernzerhof, *Phys. Rev. Lett.* **77**, 3865 (1996).
+4. S. J. Clark et al., *Z. Kristallogr.* **220**, 567 (2005).
+5. B. G. Pfrommer et al., *J. Comput. Phys.* **131**, 233 (1997).
+6. R. H. Byrd, J. Nocedal and R. B. Schnabel, *Math. Program.* **63**, 129 (1994).
+
+### 3.3. Total Energy During Geometry Optimization
+
+The total energy decreased from approximately −4956.675 eV at step 1 to −4956.699 eV at step 7, a reduction of about 0.024 eV.
+
+<img width="1917" height="1030" alt="Screenshot (2103)" src="https://github.com/user-attachments/assets/b976d30c-1dbb-4a0f-bafb-7fffb007df03" />
+
+Most of the reduction occurred in the first optimization step. The energy remained nearly constant from step 5 onward, which is consistent with the convergence plot and indicates that a stable (minimum-energy) structure was reached.
 
