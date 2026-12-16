@@ -260,3 +260,24 @@ The slight overestimation of c is typical of the GGA-PBE functional.
 
 Most of the reduction occurred in the first optimization step. The energy remained nearly constant from step 5 onward, which is consistent with the convergence plot and indicates that a stable (minimum-energy) structure was reached.
 
+### 3.5. Primitive and Conventional Unit Cell Comparison
+
+After geometry optimization, CASTEP produced an optimized anatase TiO₂ structure containing 6 atoms (2 Ti + 4 O), corresponding to the primitive unit cell.
+
+<img width="1920" height="1080" alt="Screenshot (2105)" src="https://github.com/user-attachments/assets/a375303d-9aee-40f4-a3db-f6337b1fbbd3" />
+
+<img width="1920" height="1080" alt="Screenshot (2106)" src="https://github.com/user-attachments/assets/c2627443-dc0b-4638-9687-2b15993ffca5" />
+
+The initial structure contained 12 atoms (4 Ti + 8 O) and represented the conventional body-centered tetragonal unit cell. Therefore, the two structures have different cell representations but can describe the same crystal structure.
+
+The optimized primitive cell has a volume of 70.0784 Å³, which is approximately half the optimized conventional cell volume (140.16 Å³). This agreement confirms the consistency between the two cell representations.
+
+The lattice parameters of the optimized primitive cell are:
+
+a = b = c = 5.54973 Å
+
+α = β = 139.973°
+
+γ = 57.8946°
+
+Unlike the conventional tetragonal cell, the primitive cell has a non-orthogonal geometry. This difference is due to the use of different lattice vectors and does not necessarily indicate a change in the crystal structure.
